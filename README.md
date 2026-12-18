@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" />
+  <img src="https://github.com/Bokutoo9/Bokutoo9/blob/main/github%20banner.png?raw=true" width="100%" />
 </p>
 
 # Hi, I'm Shashank C Sindhe 👋
